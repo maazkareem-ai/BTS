@@ -1,0 +1,6 @@
+{
+  "name": "Honey & Bee",
+  "description": "Private, romantic two-person messaging application built exclusively for Honey and Bee.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
